@@ -13,7 +13,7 @@ const ethens_namehash = require('@ensdomains/eth-ens-namehash')
 */
 const is_localhost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
 
-const infura_key = '69239fa82795403c85acad5ef889505c' // whitelist origins added to infura key
+const infura_key = '69239fa82795403c85acad5ef889505c' // whitelist origins
 const alchemy_key = 'yOKZQOEt5sXUTVm_WOR56-21h0itKD9n' // whitelist origins
 const graph_key = '7c95a8f89dfd52c1e6bcafadd4426468' // whitelist origins
 const ens_subgraph_id = '5XqPmWe6gjyrJtFn9cLy237i4cWw2j9HcUJEXsP5qGtH'

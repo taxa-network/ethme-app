@@ -6,7 +6,8 @@
   "scripts": {
     "test": "node --test --test-concurrency=2 \"tests/*.test.mjs\"",
     "build": "webpack",
-    "watch": "webpack --watch"
+    "watch": "webpack --watch",
+    "page-load": "node tests/page-load/run.mjs"
   },
   "author": "Abdul Moiz",
   "license": "ISC",
