@@ -1,6 +1,8 @@
 .env
 env.js
 node_modules/
+frontend/tests/page-load
+
 out/
 cache/
 broadcast/
